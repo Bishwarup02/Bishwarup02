@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="208" viewBox="0 0 1080 208" role="img" aria-labelledby="title">
+<title id="title">Bishwarup Mishra · Applied AI and Generative AI. Two ranked lists merge into one.</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#09172d"/><stop offset="1" stop-color="#112e59"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#77baff" opacity=".22"/></pattern>
+</defs>
+<rect width="1080" height="208" rx="18" fill="url(#bg)"/>
+<rect x="630" width="440" height="208" fill="url(#dots)"/>
+<path stroke="#55b9ff" stroke-width="5" d="M43 56v96"/>
+<g font-family="Arial, sans-serif"><text x="70" y="101" fill="#f5faff" font-size="52" font-weight="700">Bishwarup Mishra</text><text x="73" y="145" font-size="22" letter-spacing="2" fill="#91d1ff">APPLIED AI  /  GENERATIVE AI</text></g>
+<g fill="none" stroke-width="3"><path stroke="#519cff" d="M718 55H778C833 55 806 104 864 104H923"/><path stroke="#5ce0df" d="M718 153H778C833 153 806 104 864 104H923"/></g>
+<g stroke-width="7" stroke-linecap="round"><path stroke="#519cff" d="M666 41h61m-61 14h52m-52 14h33"/><path stroke="#5ce0df" d="M666 139h46m-46 14h52m-52 14h63"/><path stroke="#edf7ff" d="M933 83h72m-72 14h60m-60 14h44m-44 14h32"/></g>
+<circle cx="864" cy="104" r="11" fill="#102448" stroke="#fff" stroke-width="3"/>
+</svg>

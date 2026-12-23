@@ -1,16 +1,17 @@
-## Hi there 👋
+![Bishwarup Mishra — Applied AI and Generative AI](./header.svg)
 
-<!--
-**Bishwarup02/Bishwarup02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in production support and software maintenance, and I’m pursuing a master’s in Artificial Intelligence.
 
-Here are some ideas to get you started:
+When an application fails, I want to know **where to look first**. Sometimes an exact error message points straight to the answer. Other times, someone has already described the same problem in completely different words. That’s what got me interested in combining keyword search with semantic search.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+
+**[AKSTAR](https://github.com/Bishwarup02/AKSTAR)** is my project for exploring how AI can help engineers investigate errors. I’m working on the retrieval step first. Can it find the right documentation or a similar incident? Does reranking put the most useful result first?
+
+[Explore the retrieval code](https://github.com/Bishwarup02/AKSTAR/blob/main/akstar/retrieval.py) · [See how reranking works](https://github.com/Bishwarup02/AKSTAR/blob/main/akstar/reranker.py)
+
+## Engineering background
+
+I work with Java, Spring Boot, REST APIs and SQL. My [order and product services](https://github.com/Bishwarup02/order-product-microservice) show how I’ve used those tools to connect two services and update inventory when an order comes in.
+
+I use Python for my AI projects. The question I keep coming back to is how to tell when a system has enough evidence to answer, and when it should say *I don’t know*.

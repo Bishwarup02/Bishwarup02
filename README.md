@@ -1,6 +1,6 @@
 ![Bishwarup Mishra — Applied AI and Generative AI](./header.svg)
 
-I work in production support and software maintenance, and I’m pursuing a master’s in Artificial Intelligence.
+I work in production + I’m pursuing a master’s in Artificial Intelligence.
 
 When an application fails, I want to know **where to look first**. Sometimes an exact error message points straight to the answer. Other times, someone has already described the same problem in completely different words. That’s what got me interested in combining keyword search with semantic search.
 
